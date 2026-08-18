@@ -1,0 +1,463 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>HR Recruiter - Jobs</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Hanken+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#f8f9ff",
+                    "primary-container": "#4f46e5",
+                    "on-secondary-fixed": "#002113",
+                    "error": "#ba1a1a",
+                    "tertiary-container": "#885500",
+                    "inverse-on-surface": "#eaf1ff",
+                    "surface-bright": "#f8f9ff",
+                    "surface-tint": "#4d44e3",
+                    "inverse-surface": "#213145",
+                    "primary-fixed": "#e2dfff",
+                    "on-secondary-fixed-variant": "#005236",
+                    "tertiary": "#684000",
+                    "surface-variant": "#d3e4fe",
+                    "inverse-primary": "#c3c0ff",
+                    "background": "#f8f9ff",
+                    "on-error": "#ffffff",
+                    "on-primary-fixed": "#0f0069",
+                    "on-error-container": "#93000a",
+                    "primary-fixed-dim": "#c3c0ff",
+                    "surface-container-high": "#dce9ff",
+                    "secondary-fixed": "#6ffbbe",
+                    "on-tertiary-container": "#ffd4a4",
+                    "on-secondary-container": "#00714d",
+                    "on-primary-container": "#dad7ff",
+                    "on-surface": "#0b1c30",
+                    "error-container": "#ffdad6",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed-dim": "#ffb95f",
+                    "outline": "#777587",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-fixed-dim": "#4edea3",
+                    "on-background": "#0b1c30",
+                    "on-surface-variant": "#464555",
+                    "surface-container-highest": "#d3e4fe",
+                    "primary": "#3525cd",
+                    "outline-variant": "#c7c4d8",
+                    "tertiary-fixed": "#ffddb8",
+                    "secondary-container": "#6cf8bb",
+                    "on-tertiary-fixed": "#2a1700",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-fixed-variant": "#653e00",
+                    "on-primary-fixed-variant": "#3323cc",
+                    "surface-container": "#e5eeff",
+                    "secondary": "#006c49",
+                    "surface-container-low": "#eff4ff",
+                    "on-secondary": "#ffffff",
+                    "surface-dim": "#cbdbf5"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "md": "16px",
+                    "base": "4px",
+                    "xl": "32px",
+                    "lg": "24px",
+                    "container-padding": "24px",
+                    "gutter": "20px",
+                    "xs": "8px",
+                    "sm": "12px"
+            },
+            "fontFamily": {
+                    "body-lg": [
+                            "Inter"
+                    ],
+                    "headline-xl": [
+                            "Hanken Grotesk"
+                    ],
+                    "label-sm": [
+                            "Inter"
+                    ],
+                    "headline-md": [
+                            "Hanken Grotesk"
+                    ],
+                    "body-sm": [
+                            "Inter"
+                    ],
+                    "headline-lg": [
+                            "Hanken Grotesk"
+                    ],
+                    "body-md": [
+                            "Inter"
+                    ],
+                    "label-md": [
+                            "Inter"
+                    ]
+            },
+            "fontSize": {
+                    "body-lg": [
+                            "16px",
+                            {
+                                    "lineHeight": "24px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-xl": [
+                            "30px",
+                            {
+                                    "lineHeight": "38px",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "label-sm": [
+                            "11px",
+                            {
+                                    "lineHeight": "14px",
+                                    "letterSpacing": "0.05em",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "headline-md": [
+                            "20px",
+                            {
+                                    "lineHeight": "28px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "body-sm": [
+                            "12px",
+                            {
+                                    "lineHeight": "18px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-lg": [
+                            "24px",
+                            {
+                                    "lineHeight": "32px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "body-md": [
+                            "14px",
+                            {
+                                    "lineHeight": "20px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "label-md": [
+                            "13px",
+                            {
+                                    "lineHeight": "16px",
+                                    "letterSpacing": "0.02em",
+                                    "fontWeight": "600"
+                            }
+                    ]
+            }
+    },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md h-screen overflow-hidden flex">
+<!-- SideNavBar -->
+<nav class="hidden md:flex bg-surface dark:bg-inverse-surface border-r border-outline-variant dark:border-outline fixed left-0 top-0 h-full w-[240px] flex-col py-md z-50">
+<div class="px-lg pb-lg flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary dark:text-inverse-primary text-[28px]" style="font-variation-settings: 'FILL' 1;">groups</span>
+<span class="font-headline-md text-headline-md font-bold text-primary dark:text-inverse-primary">HR Recruiter</span>
+</div>
+<div class="flex-1 px-sm space-y-1">
+<a class="flex items-center gap-3 text-on-surface-variant dark:text-surface-variant px-4 py-3 hover:bg-surface-container-high dark:hover:bg-surface-variant transition-all hover:bg-surface-container-low transition-colors rounded-lg" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-label-md text-label-md">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 bg-primary-fixed text-on-primary-fixed-variant font-bold rounded-lg px-4 py-3 border-l-4 border-primary hover:bg-surface-container-high dark:hover:bg-surface-variant transition-all scale-[0.98] transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">work</span>
+<span class="font-label-md text-label-md">Jobs</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant dark:text-surface-variant px-4 py-3 hover:bg-surface-container-high dark:hover:bg-surface-variant transition-all hover:bg-surface-container-low transition-colors rounded-lg" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="font-label-md text-label-md">Candidates</span>
+</a>
+</div>
+<div class="px-sm pt-md border-t border-outline-variant dark:border-outline mt-auto">
+<a class="flex items-center gap-3 text-on-surface-variant dark:text-surface-variant px-4 py-3 hover:bg-surface-container-high dark:hover:bg-surface-variant transition-all hover:bg-surface-container-low transition-colors rounded-lg" href="#">
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-bold text-sm">A</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md">Admin HR</span>
+<span class="font-body-sm text-body-sm text-outline">admin@company.com</span>
+</div>
+</a>
+</div>
+</nav>
+<!-- Main Content Area -->
+<div class="flex-1 flex flex-col md:ml-[240px] h-full relative">
+<!-- TopNavBar -->
+<header class="bg-surface-bright dark:bg-surface-container-lowest border-b border-outline-variant dark:border-outline docked full-width top sticky z-40 flex justify-between items-center w-full h-16 px-lg shrink-0">
+<div class="flex-1 max-w-2xl relative group">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg py-2 pl-10 pr-4 text-body-md focus-within:ring-2 focus-within:ring-primary-container transition-all focus:border-primary-container outline-none text-on-surface" placeholder="Search jobs, candidates, applications..." type="text">
+</div>
+<div class="flex items-center gap-4 ml-4">
+<button class="hidden md:flex items-center justify-center gap-2 bg-primary text-on-primary hover:bg-surface-tint transition-colors px-4 py-2 rounded-lg font-label-md text-label-md shadow-sm">
+<span class="material-symbols-outlined text-[18px]">add</span>
+                    Create Job
+                </button>
+<div class="flex items-center gap-2">
+<button class="relative text-on-surface-variant dark:text-surface-variant hover:bg-surface-container-low dark:hover:bg-inverse-surface rounded-full p-2 transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-1.5 right-1.5 w-2 h-2 bg-error rounded-full"></span>
+</button>
+<button class="text-on-surface-variant dark:text-surface-variant hover:bg-surface-container-low dark:hover:bg-inverse-surface rounded-full p-2 transition-colors">
+<span class="material-symbols-outlined">mail</span>
+</button>
+</div>
+<div class="w-8 h-8 rounded-full bg-inverse-surface text-on-primary flex items-center justify-center font-bold text-sm md:hidden ml-2 cursor-pointer">A</div>
+</div>
+</header>
+<!-- Canvas -->
+<main class="flex-1 overflow-y-auto bg-background p-lg lg:p-xl scroll-smooth">
+<div class="max-w-[1440px] mx-auto space-y-lg">
+<!-- Page Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div>
+<h1 class="font-headline-xl text-headline-xl text-on-surface">Jobs</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Manage and track all your job openings.</p>
+</div>
+<div class="flex items-center gap-3">
+<button class="flex items-center justify-center gap-2 border border-outline-variant hover:bg-surface-container-low transition-colors px-4 py-2 rounded-lg font-label-md text-label-md bg-surface-container-lowest text-on-surface shadow-sm">
+<span class="material-symbols-outlined text-[18px]">download</span>
+                            Export
+                        </button>
+<button class="md:hidden flex items-center justify-center gap-2 bg-primary text-on-primary hover:bg-surface-tint transition-colors px-4 py-2 rounded-lg font-label-md text-label-md shadow-sm">
+<span class="material-symbols-outlined text-[18px]">add</span>
+                            Create Job
+                        </button>
+</div>
+</div>
+<!-- Metrics Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-md">
+<!-- Metric Card 1 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md flex items-center gap-4 shadow-[0_2px_4px_rgba(0,0,0,0.02)]">
+<div class="w-12 h-12 rounded-lg bg-primary-fixed flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined">work</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Total Jobs</p>
+<p class="font-headline-lg text-headline-lg text-on-surface mt-1">24</p>
+<p class="font-body-sm text-body-sm text-secondary mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">trending_up</span> 4 new this month
+                            </p>
+</div>
+</div>
+<!-- Metric Card 2 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md flex items-center gap-4 shadow-[0_2px_4px_rgba(0,0,0,0.02)]">
+<div class="w-12 h-12 rounded-lg bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed-variant shrink-0">
+<span class="material-symbols-outlined">how_to_reg</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Active Jobs</p>
+<p class="font-headline-lg text-headline-lg text-on-surface mt-1">16</p>
+<p class="font-body-sm text-body-sm text-secondary mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">trending_up</span> 12% vs last month
+                            </p>
+</div>
+</div>
+<!-- Metric Card 3 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md flex items-center gap-4 shadow-[0_2px_4px_rgba(0,0,0,0.02)]">
+<div class="w-12 h-12 rounded-lg bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed-variant shrink-0">
+<span class="material-symbols-outlined">draft</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Draft Jobs</p>
+<p class="font-headline-lg text-headline-lg text-on-surface mt-1">4</p>
+<p class="font-body-sm text-body-sm text-error mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">trending_down</span> 20% vs last month
+                            </p>
+</div>
+</div>
+<!-- Metric Card 4 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md flex items-center gap-4 shadow-[0_2px_4px_rgba(0,0,0,0.02)]">
+<div class="w-12 h-12 rounded-lg bg-primary-fixed-dim flex items-center justify-center text-on-primary-fixed-variant shrink-0">
+<span class="material-symbols-outlined">inbox</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Total Applications</p>
+<p class="font-headline-lg text-headline-lg text-on-surface mt-1">1,248</p>
+<p class="font-body-sm text-body-sm text-secondary mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">trending_up</span> 18% vs last month
+                            </p>
+</div>
+</div>
+</div>
+<!-- Data Table Section -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl shadow-[0_2px_4px_rgba(0,0,0,0.02)] overflow-hidden">
+<!-- Table Toolbar -->
+<div class="p-md border-b border-outline-variant flex flex-col lg:flex-row gap-4 justify-between items-center bg-surface-container-lowest">
+<div class="flex items-center gap-6 overflow-x-auto w-full lg:w-auto hide-scrollbar pb-2 lg:pb-0">
+<button class="text-primary font-label-md text-label-md border-b-2 border-primary pb-2 whitespace-nowrap">All Jobs <span class="ml-1 bg-primary-fixed text-primary px-2 py-0.5 rounded-full text-xs">24</span></button>
+<button class="text-on-surface-variant hover:text-on-surface font-label-md text-label-md pb-2 whitespace-nowrap transition-colors">Active <span class="ml-1 bg-secondary-fixed text-secondary px-2 py-0.5 rounded-full text-xs">16</span></button>
+<button class="text-on-surface-variant hover:text-on-surface font-label-md text-label-md pb-2 whitespace-nowrap transition-colors">Draft <span class="ml-1 bg-surface-container-high text-on-surface-variant px-2 py-0.5 rounded-full text-xs">4</span></button>
+<button class="text-on-surface-variant hover:text-on-surface font-label-md text-label-md pb-2 whitespace-nowrap transition-colors">Closed <span class="ml-1 bg-error-container text-error px-2 py-0.5 rounded-full text-xs">4</span></button>
+<button class="text-on-surface-variant hover:text-on-surface font-label-md text-label-md pb-2 whitespace-nowrap transition-colors">On Hold <span class="ml-1 bg-tertiary-fixed text-tertiary px-2 py-0.5 rounded-full text-xs">0</span></button>
+</div>
+<div class="flex items-center gap-2 w-full lg:w-auto">
+<div class="relative flex-1 lg:w-64">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[18px]">search</span>
+<input class="w-full bg-surface border border-outline-variant rounded-lg py-1.5 pl-9 pr-3 text-body-sm focus:ring-1 focus:ring-primary focus:border-primary outline-none transition-all" placeholder="Search by title, department..." type="text">
+</div>
+<button class="flex items-center justify-center gap-1 border border-outline-variant hover:bg-surface-container-low transition-colors px-3 py-1.5 rounded-lg font-label-md text-label-md bg-surface-container-lowest text-on-surface shrink-0">
+<span class="material-symbols-outlined text-[18px]">filter_list</span>
+                                Filters
+                            </button>
+</div>
+</div>
+<!-- Table -->
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-outline-variant bg-surface">
+<th class="p-md font-label-sm text-label-sm text-outline font-medium uppercase tracking-wider">Job Title</th>
+<th class="p-md font-label-sm text-label-sm text-outline font-medium uppercase tracking-wider">Department</th>
+<th class="p-md font-label-sm text-label-sm text-outline font-medium uppercase tracking-wider">Location</th>
+<th class="p-md font-label-sm text-label-sm text-outline font-medium uppercase tracking-wider">Type</th>
+<th class="p-md font-label-sm text-label-sm text-outline font-medium uppercase tracking-wider">Applications</th>
+<th class="p-md font-label-sm text-label-sm text-outline font-medium uppercase tracking-wider">Status</th>
+<th class="p-md font-label-sm text-label-sm text-outline font-medium uppercase tracking-wider text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="font-body-sm text-body-sm text-on-surface">
+<!-- Row 1 -->
+<tr class="border-b border-outline-variant hover:bg-surface-container-low transition-colors group">
+<td class="p-md">
+<div class="font-label-md text-label-md text-on-surface">Software Engineer</div>
+<div class="text-on-surface-variant text-xs mt-0.5">Req ID: JOB-1001</div>
+</td>
+<td class="p-md">Engineering</td>
+<td class="p-md flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-outline">location_on</span> Noida, India</td>
+<td class="p-md">Full Time</td>
+<td class="p-md font-label-md">186</td>
+<td class="p-md">
+<span class="bg-secondary-container text-on-secondary-container px-2 py-1 rounded-md text-xs font-medium">Active</span>
+</td>
+<td class="p-md text-right">
+<div class="flex justify-end gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-1.5 text-on-surface-variant hover:bg-surface-container-high hover:text-primary rounded-md transition-colors"><span class="material-symbols-outlined text-[20px]">visibility</span></button>
+<button class="p-1.5 text-on-surface-variant hover:bg-surface-container-high hover:text-primary rounded-md transition-colors"><span class="material-symbols-outlined text-[20px]">more_vert</span></button>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="border-b border-outline-variant hover:bg-surface-container-low transition-colors group">
+<td class="p-md">
+<div class="font-label-md text-label-md text-on-surface">Backend Developer</div>
+<div class="text-on-surface-variant text-xs mt-0.5">Req ID: JOB-1002</div>
+</td>
+<td class="p-md">Engineering</td>
+<td class="p-md flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-outline">location_on</span> Delhi, India</td>
+<td class="p-md">Full Time</td>
+<td class="p-md font-label-md">94</td>
+<td class="p-md">
+<span class="bg-secondary-container text-on-secondary-container px-2 py-1 rounded-md text-xs font-medium">Active</span>
+</td>
+<td class="p-md text-right">
+<div class="flex justify-end gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-1.5 text-on-surface-variant hover:bg-surface-container-high hover:text-primary rounded-md transition-colors"><span class="material-symbols-outlined text-[20px]">visibility</span></button>
+<button class="p-1.5 text-on-surface-variant hover:bg-surface-container-high hover:text-primary rounded-md transition-colors"><span class="material-symbols-outlined text-[20px]">more_vert</span></button>
+</div>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="border-b border-outline-variant hover:bg-surface-container-low transition-colors group">
+<td class="p-md">
+<div class="font-label-md text-label-md text-on-surface">UI/UX Designer</div>
+<div class="text-on-surface-variant text-xs mt-0.5">Req ID: JOB-1003</div>
+</td>
+<td class="p-md">Product</td>
+<td class="p-md flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-outline">location_on</span> Bangalore, India</td>
+<td class="p-md">Full Time</td>
+<td class="p-md font-label-md">68</td>
+<td class="p-md">
+<span class="bg-secondary-container text-on-secondary-container px-2 py-1 rounded-md text-xs font-medium">Active</span>
+</td>
+<td class="p-md text-right">
+<div class="flex justify-end gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-1.5 text-on-surface-variant hover:bg-surface-container-high hover:text-primary rounded-md transition-colors"><span class="material-symbols-outlined text-[20px]">visibility</span></button>
+<button class="p-1.5 text-on-surface-variant hover:bg-surface-container-high hover:text-primary rounded-md transition-colors"><span class="material-symbols-outlined text-[20px]">more_vert</span></button>
+</div>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="border-b border-outline-variant hover:bg-surface-container-low transition-colors group">
+<td class="p-md">
+<div class="font-label-md text-label-md text-on-surface">DevOps Engineer</div>
+<div class="text-on-surface-variant text-xs mt-0.5">Req ID: JOB-1004</div>
+</td>
+<td class="p-md">Engineering</td>
+<td class="p-md flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-outline">location_on</span> Pune, India</td>
+<td class="p-md">Full Time</td>
+<td class="p-md font-label-md">52</td>
+<td class="p-md">
+<span class="bg-tertiary-fixed text-tertiary px-2 py-1 rounded-md text-xs font-medium">Draft</span>
+</td>
+<td class="p-md text-right">
+<div class="flex justify-end gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-1.5 text-on-surface-variant hover:bg-surface-container-high hover:text-primary rounded-md transition-colors"><span class="material-symbols-outlined text-[20px]">visibility</span></button>
+<button class="p-1.5 text-on-surface-variant hover:bg-surface-container-high hover:text-primary rounded-md transition-colors"><span class="material-symbols-outlined text-[20px]">more_vert</span></button>
+</div>
+</td>
+</tr>
+<!-- Row 5 -->
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="p-md">
+<div class="font-label-md text-label-md text-on-surface">HR Executive</div>
+<div class="text-on-surface-variant text-xs mt-0.5">Req ID: JOB-1006</div>
+</td>
+<td class="p-md">Human Resources</td>
+<td class="p-md flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-outline">location_on</span> Noida, India</td>
+<td class="p-md">Full Time</td>
+<td class="p-md font-label-md">31</td>
+<td class="p-md">
+<span class="bg-error-container text-error px-2 py-1 rounded-md text-xs font-medium">Closed</span>
+</td>
+<td class="p-md text-right">
+<div class="flex justify-end gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-1.5 text-on-surface-variant hover:bg-surface-container-high hover:text-primary rounded-md transition-colors"><span class="material-symbols-outlined text-[20px]">visibility</span></button>
+<button class="p-1.5 text-on-surface-variant hover:bg-surface-container-high hover:text-primary rounded-md transition-colors"><span class="material-symbols-outlined text-[20px]">more_vert</span></button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination -->
+<div class="p-md border-t border-outline-variant bg-surface flex flex-col sm:flex-row justify-between items-center gap-4 text-body-sm text-on-surface-variant">
+<div>Showing 1 to 5 of 24 jobs</div>
+<div class="flex items-center gap-1">
+<button class="w-8 h-8 flex items-center justify-center border border-outline-variant rounded-md hover:bg-surface-container-low text-on-surface-variant transition-colors disabled:opacity-50" disabled=""><span class="material-symbols-outlined text-[18px]">chevron_left</span></button>
+<button class="w-8 h-8 flex items-center justify-center border border-primary bg-primary-fixed text-primary font-medium rounded-md">1</button>
+<button class="w-8 h-8 flex items-center justify-center border border-outline-variant rounded-md hover:bg-surface-container-low text-on-surface transition-colors">2</button>
+<button class="w-8 h-8 flex items-center justify-center border border-outline-variant rounded-md hover:bg-surface-container-low text-on-surface transition-colors">3</button>
+<span class="px-2">...</span>
+<button class="w-8 h-8 flex items-center justify-center border border-outline-variant rounded-md hover:bg-surface-container-low text-on-surface transition-colors">5</button>
+<button class="w-8 h-8 flex items-center justify-center border border-outline-variant rounded-md hover:bg-surface-container-low text-on-surface-variant transition-colors"><span class="material-symbols-outlined text-[18px]">chevron_right</span></button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

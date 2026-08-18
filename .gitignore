@@ -1,0 +1,33 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Secrets. backend/.zoho-tokens.json holds the Zoho refresh token, which does
+# not expire — committing it would be permanent org-wide access.
+.env
+.env.*
+!.env.example
+backend/.zoho-tokens.json
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.mcp.json
+.claude/settings.json

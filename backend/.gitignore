@@ -1,0 +1,7 @@
+node_modules
+.env
+.env.local
+
+# Contains the refresh token — permanent org-wide access if leaked.
+.zoho-tokens.json
+*.tmp
